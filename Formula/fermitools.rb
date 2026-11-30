@@ -10,8 +10,8 @@ class Fermitools < Formula
   url "https://github.com/fermi-lat/ScienceTools.git",
       tag:      "Fermitools-2.5.4",
       revision: "be71c43867fb754b5ba98514d8097661802ae4fd"
-  version_scheme 1
   license "BSD-3-Clause"
+  version_scheme 1
 
   depends_on "cmake" => :build
   depends_on "llvm" => :build
