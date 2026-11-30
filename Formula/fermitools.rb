@@ -13,6 +13,12 @@ class Fermitools < Formula
   license "BSD-3-Clause"
   version_scheme 1
 
+  bottle do
+    root_url "https://github.com/fermi-lat/homebrew-fermitools/releases/download/fermitools-2.5.4"
+    sha256 cellar: :any, arm64_tahoe:  "df8172749b82078b697e587e4ce0d69a458d02d5f518fab2dfe970c59561ebf5"
+    sha256 cellar: :any, x86_64_linux: "854a1ed1d3fffa7e613e4827e0c12de7d2b8b952934709890cbf365ce35eb26e"
+  end
+
   depends_on "cmake" => :build
   depends_on "llvm" => :build
   depends_on "ninja" => :build
